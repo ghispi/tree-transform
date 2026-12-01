@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Builds the documentation site (make docs-site) with Zensical, the MkDocs-compatible successor of Material for MkDocs.
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 COPY requirements.txt /tmp/requirements.txt
 RUN pip install --no-cache-dir -r /tmp/requirements.txt
